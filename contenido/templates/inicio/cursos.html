@@ -1,0 +1,72 @@
+{% extends "inicio/encabezado.html" %}
+
+{% block titulo %} Principal {% endblock %}
+
+{% block contenido %}
+<div class="container py-5">
+  <h2 class="text-center mb-4">Cursos Disponibles</h2>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+    <!-- Curso 1 -->
+    <div class="col">
+      <div class="card shadow-sm h-100">
+        <img src="https://coursecouponclub.com/wp-content/uploads/2021/08/1509816_dff8-2048x1152.jpg" class="card-img-top" alt="Curso JavaScript">
+        <div class="card-body">
+          <h5 class="card-title">JavaScript Moderno</h5>
+          <p class="card-text">Aprende las bases y herramientas modernas de JavaScript, incluyendo ES6+, módulos y buenas prácticas.</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <small class="text-muted">Duración: 3 semanas</small>
+            <a href="#" class="btn btn-sm btn-outline-primary">Ver más</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Curso 2 -->
+    <div class="col">
+      <div class="card shadow-sm h-100">
+        <img src="https://facialix.com/wp-content/uploads/2023/05/react-blog.jpg" class="card-img-top" alt="Curso React">
+        <div class="card-body">
+          <h5 class="card-title">Desarrollo con React</h5>
+          <p class="card-text">Construye interfaces dinámicas y responsivas usando React, JSX, props, hooks y más.</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <small class="text-muted">Duración: 4 semanas</small>
+            <a href="#" class="btn btn-sm btn-outline-primary">Ver más</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Curso 3 -->
+    <div class="col">
+      <div class="card shadow-sm h-100">
+        <img src="https://th.bing.com/th/id/R.60881fc2cc6017051bb5e2ec0dedd951?rik=kYt5c1RvJF1kag&riu=http%3a%2f%2fcursin.net%2fwp-content%2fuploads%2f2022%2f11%2fpython-curso.jpg&ehk=%2bdrE9PscqCys2vqi77kpMqPhFU5Gi4tTFc3Qe49pGyQ%3d&risl=&pid=ImgRaw&r=0" class="card-img-top" alt="Curso Python">
+        <div class="card-body">
+          <h5 class="card-title">Python para Ciencia de Datos</h5>
+          <p class="card-text">Explora análisis de datos, visualización y machine learning con Python, pandas, NumPy y más.</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <small class="text-muted">Duración: 5 semanas</small>
+            <a href="#" class="btn btn-sm btn-outline-primary">Ver más</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Curso 4 -->
+    <div class="col">
+      <div class="card shadow-sm h-100">
+        <img src="https://th.bing.com/th/id/OIP.9_zeeWJ3xySKsrf8lNJF6wAAAA?rs=1&pid=ImgDetMain" class="card-img-top" alt="Curso Flutter">
+        <div class="card-body">
+          <h5 class="card-title">Desarrollo de Apps con Flutter</h5>
+          <p class="card-text">Aprende a crear aplicaciones móviles nativas con Flutter y Dart desde cero.</p>
+          <div class="d-flex justify-content-between align-items-center">
+            <small class="text-muted">Duración: 6 semanas</small>
+            <a href="#" class="btn btn-sm btn-outline-primary">Ver más</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+{% endblock %}

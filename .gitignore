@@ -1,0 +1,11 @@
+# Ignore files and folders
+_pycache_/
+*.pyc
+*.pyo
+*.sqlite3
+env/
+venv/
+media/
+*.log
+*.idea/
+.DS_Store
