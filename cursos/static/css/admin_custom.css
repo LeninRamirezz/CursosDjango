@@ -1,0 +1,44 @@
+/* Estilo oscuro + acento turquesa */
+body {
+    background-color: #121212;
+    color: #e0e0e0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+a {
+    color: #00bcd4;
+}
+a:visited {
+    color: #80deea;
+}
+
+#header {
+    background-color: #00bcd4;
+    border-bottom: 3px solid #0097a7;
+}
+
+#header h1 {
+    color: white;
+}
+
+#user-tools {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+
+.module caption {
+    background-color: #00acc1;
+    color: white;
+}
+
+.breadcrumbs {
+    background-color: #1e1e1e;
+    color: #bdbdbd;
+    padding: 8px;
+}
+
+.button.default, input[type=submit].default {
+    background-color: #00acc1;
+    border: none;
+    color: white;
+}
