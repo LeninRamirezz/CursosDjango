@@ -1,0 +1,48 @@
+{% extends "inicio/encabezado.html" %}
+
+{% block titulo %} Crear Curso {% endblock %}
+{% block texto %} Nuevo curso {% endblock %}
+
+{% block contenido %}
+<h2 style="text-align:center;">Crear un Nuevo Curso</h2>
+
+<form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    <table border="0" cellpadding="10" cellspacing="0" align="center">
+        <tr>
+            <td><strong>NOMBRE:</strong></td>
+            <td><input type="text" name="nombre" required></td>
+        </tr>
+        <tr>
+            <td><strong>DESCRIPCIÓN:</strong></td>
+            <td><textarea name="descripcion" rows="4" cols="40" required></textarea></td>
+        </tr>
+        <tr>
+            <td><strong>DURACIÓN (HORAS):</strong></td>
+            <td><input type="number" name="duracion" required></td>
+        </tr>
+        <tr>
+            <td><strong>MODALIDAD:</strong></td>
+            <td>
+                <select name="modalidad" required>
+                    <option value="Presencial">Presencial</option>
+                    <option value="Virtual">Virtual</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td><strong>NIVEL:</strong></td>
+            <td><input type="text" name="nivel" required></td>
+        </tr>
+        <tr>
+            <td><strong>IMAGEN:</strong></td>
+            <td><input type="file" name="imagen" required></td>
+        </tr>
+        <tr>
+            <td colspan="2" align="center">
+                <button type="submit" style="padding: 10px 20px; font-weight: bold;">✅ CREAR CURSO</button>
+            </td>
+        </tr>
+    </table>
+</form>
+{% endblock %}

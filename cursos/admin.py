@@ -1,5 +1,8 @@
 from django.contrib import admin
 from .models import Curso
+from .models import Actividad
+from django.contrib import admin
+
 
 @admin.register(Curso)
 class CursoAdmin(admin.ModelAdmin):
@@ -29,3 +32,10 @@ class CursoAdmin(admin.ModelAdmin):
         # Personalizamos para que la app se muestre como "CONVOCATORIAS"
         perms['view'] = True
         return perms
+
+class comentario(admin.ModelAdmin):
+    list_display = ('id','descripcion')
+    search_fields = ('id','created')
+    date_hierarchy = 'created'
+    readonly_fields = ('created','id')
+admin.site.register(Actividad,comentario)

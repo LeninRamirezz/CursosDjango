@@ -1,0 +1,14 @@
+{% extends "inicio/encabezado.html" %}
+
+{% block titulo %} Confirmar Eliminación {% endblock %}
+{% block texto %} Confirma si deseas eliminar el curso {% endblock %}
+
+{% block contenido %}
+<h2>¿Estás seguro que quieres eliminar el curso: "{{ curso.nombre }}"?</h2>
+
+<form method="POST" action="{% url 'eliminar_curso' curso.id %}">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">Sí, eliminar</button>
+    <a href="{% url 'cursos' %}" class="btn btn-secondary">Cancelar</a>
+</form>
+{% endblock %}
